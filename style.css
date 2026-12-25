@@ -1,0 +1,15 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+.header_container {
+    padding: 116px 520px 100px 525px;
+}
+.header__text {
+    font-weight: 700;
+    font-family: "Inter";
+    font-size: 30px;
+}
+.image__image {
+    padding-left: 400px;
+}
